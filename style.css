@@ -26,7 +26,7 @@ h1 { font-size: 40px; text-wrap: balance; }
   border-radius: 100px;
   text-decoration: none;
 }
-.paper:hover { background: #1d1d1d; }
+a.paper:hover { background: #1d1d1d; }
 .overview { margin-block: 36px; }
 figure > a { display: block; cursor: zoom-in; }
 img { display: block; width: 100%; height: auto; }
