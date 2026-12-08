@@ -45,7 +45,8 @@ figure + h3 { margin-top: 32px; }
 .clips figcaption span { font-size: 14px; color: #565656; }
 .clips video { display: block; width: 100%; aspect-ratio: 9 / 16; background: #161616; border-radius: 6px; }
 #videos { width: min(1440px, calc(100% - 48px)); scroll-margin-top: 16px; }
-#videos > h2, #videos > p { max-width: 850px; margin-inline: auto; }
+#videos > h2, #videos > p, #videos > .gallery-heading { max-width: 850px; margin-inline: auto; }
+#videos > .gallery-heading { margin-top: 32px; margin-bottom: 10px; }
 @media (max-width: 900px) { .clips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 500px) { .clips { grid-template-columns: 1fr; } }
 table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
